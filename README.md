@@ -1,1 +1,1 @@
-# lab-ai
+# lab-aiMi laboratorio de AI local
